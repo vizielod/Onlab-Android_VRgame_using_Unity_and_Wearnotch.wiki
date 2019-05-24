@@ -10,6 +10,8 @@ De mindezektől eltekintve érdekes dolgokat lehet már most művelni a rendszer
 
 Lássunk néhány alap adatot az eszközről:
 
+![](https://drive.google.com/open?id=1-_EuuTTaY_SN0zmeInzGT243DC8kriEg)
+
 Az alkalmazáson keresztül egyelőre maximum 18 szenzort, vagyis 3 szett Notch-ot tudunk párosítani és ezekkel végzett mozgásokat rögzíteni. Az alábbi illusztrációk mutatják is, hogy hova helyezzük a szenzorokat annak függvényében, hogy hány darabbal dolgozunk épp. Továbbá az is definiálva van, ha például csak egyet használunk akkor annak mindenképp a mellkasra kell kerülnie, az az úgynevezett master notch (master bone), három esetén a másik kettő a felkarokra és így tovább. Mindig pontosan meg van határozva, hogy adott számú szenzor esetén melyiket hova kell helyezni, melyik testrészre. Ezt a kis notch-ok a bennük található LED-ek különböző színben való világításával jelzik.
 
 
