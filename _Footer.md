@@ -1,1 +1,1 @@
-Vizi Előd - BME - Szoftverfejlesztés/AUT - Önlabor - 2019
+Vizi Előd - BME - Szoftverfejlesztés/AUT - Önlabor - 2019 -@copyright vizielod
